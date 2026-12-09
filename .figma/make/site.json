@@ -1,0 +1,11 @@
+{
+  "title": "Creative Studio Landing Page",
+  "description": "This web application offers a customizable landing page builder designed for businesses to create engaging, high-converting pages effortlessly.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
