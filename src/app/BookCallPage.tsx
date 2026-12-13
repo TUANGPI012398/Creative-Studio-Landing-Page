@@ -108,7 +108,7 @@ export function BookCallPage() {
                     <h2 className="text-xl font-light text-white tracking-tight">Select a Time</h2>
                     <div className="flex items-center gap-2 text-zinc-500 text-sm">
                       <button className="hover:text-white transition-colors p-1"><ChevronLeft size={16} /></button>
-                      <span className="font-light">October 2024</span>
+                      <span className="font-light">December 2026</span>
                       <button className="hover:text-white transition-colors p-1"><ChevronRight size={16} /></button>
                     </div>
                   </div>
@@ -119,7 +119,7 @@ export function BookCallPage() {
                       <button
                         key={d.date}
                         onClick={() => setSelectedDate(d.date)}
-                        className={`py-4 flex flex-col items-center gap-1 border transition-all duration-300 ${
+                        className={`py-4 flex flex-col items-center gap-1 border transition-all duration-800 ${
                           selectedDate === d.date
                             ? 'bg-[#ef233c] border-[#ef233c] text-white'
                             : 'bg-white/5 border-white/10 text-zinc-400 hover:border-white/30 hover:bg-white/10'
